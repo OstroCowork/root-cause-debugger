@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "type": "skills",
+  "slug": "root-cause-debugger",
+  "displayName": "Systematic Root-Cause Debugger",
+  "version": "1.0.0",
+  "category": "debugging",
+  "tags": [
+    "debugging",
+    "bugfix",
+    "performance",
+    "triage"
+  ],
+  "publisherTier": "official_default",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Guides hypothesis-driven root-cause debugging: reproduce, trace data flow, apply minimal surgical fix, and lock with a regression test.",
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/root-cause-debugger#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/root-cause-debugger/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/root-cause-debugger.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/root-cause-debugger"
+  }
+}
